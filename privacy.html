@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Privacy Policy for PromptTest Studio — local-first data handling, credential security, retention, and user controls." />
+    <meta property="og:title" content="Privacy Policy | PromptTest Studio" />
+    <title>Privacy Policy | PromptTest Studio</title>
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+    <link rel="stylesheet" href="styles/styles.css?v=2.2" />
+    <style>
+      .policy-section {
+        background: var(--bg-card, rgba(15, 21, 36, 0.72));
+        border: 1px solid var(--border, rgba(148, 163, 184, 0.16));
+        border-radius: var(--radius-lg, 14px);
+        padding: 1.75rem 2rem;
+        margin-bottom: 1.5rem;
+      }
+      .policy-section h2 {
+        margin-top: 0;
+        margin-bottom: 0.75rem;
+        font-size: 1.25rem;
+        color: var(--text);
+      }
+      .policy-section p, .policy-section li {
+        color: var(--text-muted);
+        line-height: 1.65;
+        font-size: 0.96rem;
+      }
+      .policy-section ul {
+        margin: 0.5rem 0 0;
+        padding-left: 1.25rem;
+      }
+      .policy-section li {
+        margin-bottom: 0.45rem;
+      }
+      .policy-meta {
+        display: inline-flex;
+        flex-wrap: wrap;
+        gap: 0.75rem;
+        margin-top: 0.75rem;
+        font-size: 0.875rem;
+        color: var(--text-muted);
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Navigation Header -->
+    <header class="header-wrap">
+      <div class="shell nav">
+        <a class="brand" href="index.html">
+          <span class="brand-mark">P</span>
+          <span>PromptTest <strong>Studio</strong></span>
+        </a>
+        <nav class="nav-links">
+          <a href="features.html">Features</a>
+          <a href="getting-started.html">Get Started</a>
+          <a href="downloads.html">Downloads</a>
+          <a href="studio.html">Docs</a>
+          <a href="changelog.html">Changelog</a>
+          <a href="faq.html">FAQ</a>
+          <a href="contact.html">Community</a>
+        </nav>
+        <div class="nav-actions">
+          <a class="btn btn-primary btn-download-primary" href="downloads.html">
+            <span>Download Studio</span>
+            <span>↓</span>
+          </a>
+          <button class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="shell page-container">
+      <div class="page-header">
+        <span class="eyebrow">Privacy &amp; Data Governance</span>
+        <h1>PromptTest Studio <span class="gradient-text">Privacy Policy</span></h1>
+        <p class="lede">
+          PromptTest Studio is designed as a local-first desktop IDE. Your test specs, mirrored Android screens, credentials, and execution artifacts stay on your machine under your control.
+        </p>
+        <div class="policy-meta">
+          <span class="meta-tag highlight">Effective Date: October 10, 2026</span>
+          <span class="meta-tag">Last Updated: December 13, 2026</span>
+          <span class="meta-tag">Publisher: Shriram Singh</span>
+        </div>
+      </div>
+
+      <section class="policy-section">
+        <h2>1. Data We Process &amp; Collect Locally</h2>
+        <p>When you use PromptTest Studio on your workstation, the application processes the following categories of data strictly to perform mobile QA authoring, device inspection, and test execution:</p>
+        <ul>
+          <li><strong>Credentials &amp; Environment Variables:</strong> Secrets, test account logins, and environment profile variables you configure in your project or Secrets Vault.</li>
+          <li><strong>Mirrored Android Screens &amp; Screenshots:</strong> Live video/frame buffers streamed over USB or Wireless ADB from your connected Android device, plus step-level failure or baseline screenshots captured during test runs.</li>
+          <li><strong>Device &amp; UI Metadata:</strong> Connected device model, Android OS version, ADB serial identifier, screen resolution, and XML UI element hierarchies inspected during authoring or execution.</li>
+          <li><strong>Test Reports &amp; Persistent Test History:</strong> Plain-English test specs, execution logs, step timings, pass/fail diagnostics, exported HTML/Markdown reports, and local run history.</li>
+          <li><strong>UI Preferences:</strong> Non-sensitive desktop preferences (such as last-opened spec file or recorder toggle state) stored in local application storage.</li>
+        </ul>
+      </section>
+
+      <section class="policy-section">
+        <h2>2. Data Persistence &amp; Storage</h2>
+        <ul>
+          <li><strong>100% Local Storage:</strong> All specs, screenshots, test reports, device diagnostics, and persistent test history are stored locally on your computer inside your chosen project workspace and local PromptTest Studio application data directories.</li>
+          <li><strong>No Publisher Cloud Database:</strong> PromptTest Studio does not maintain any central cloud server or remote database to store your files, screenshots, or test runs.</li>
+        </ul>
+      </section>
+
+      <section class="policy-section">
+        <h2>3. Data Transmission &amp; Network Connections</h2>
+        <ul>
+          <li><strong>Local Loopback &amp; ADB:</strong> Device mirroring, UI inspection, and test execution communicate locally between the desktop UI, the bundled PromptTest engine on <code>127.0.0.1</code>, and your connected Android device via ADB.</li>
+          <li><strong>Target Applications Under Test:</strong> When running a test, inputs (including credentials you supply) are sent only to the Android app running on your own connected device.</li>
+          <li><strong>Optional Release Checks / Downloads:</strong> Checking for or downloading application updates connects directly to official GitHub Releases (<code>github.com</code>).</li>
+        </ul>
+      </section>
+
+      <section class="policy-section">
+        <h2>4. Credential Handling</h2>
+        <ul>
+          <li><strong>Local-Only Secrets:</strong> Credentials and environment variables are stored locally on your machine and are never transmitted to PromptTest Studio's publisher.</li>
+          <li><strong>Runtime Interpolation &amp; Masking:</strong> Secret values are masked in the UI and excluded from plain-text display where supported, and are interpolated into test actions only at execution time on your connected device.</li>
+          <li><strong>Recommendation:</strong> Use dedicated QA/staging test accounts rather than production personal credentials whenever testing mobile applications.</li>
+        </ul>
+      </section>
+
+      <section class="policy-section">
+        <h2>5. Telemetry &amp; Analytics</h2>
+        <ul>
+          <li><strong>Zero Telemetry:</strong> PromptTest Studio does <strong>not</strong> collect, track, or transmit usage analytics, behavioral telemetry, crash-reporting beacons, or advertising identifiers to the publisher or third-party analytics services.</li>
+        </ul>
+      </section>
+
+      <section class="policy-section">
+        <h2>6. Third-Party Processors &amp; Optional AI Integrations</h2>
+        <ul>
+          <li><strong>No Default Third-Party Processors:</strong> Core local authoring, ADB mirroring, element inspection, and deterministic test execution operate offline without third-party data processors.</li>
+          <li><strong>User-Configured AI/LLM Endpoints (Optional):</strong> If you explicitly configure an external AI/LLM provider API key or custom endpoint for AI-assisted test features, prompts or screen context required for that request are sent directly from your machine to the provider you chose under that provider's own privacy policy.</li>
+          <li><strong>GitHub Hosting:</strong> Static documentation and installer downloads are hosted on GitHub Pages and GitHub Releases, which are subject to GitHub's standard service logs.</li>
+        </ul>
+      </section>
+
+      <section class="policy-section">
+        <h2>7. Data Retention &amp; Deletion</h2>
+        <ul>
+          <li><strong>User-Managed Retention:</strong> PromptTest Studio retains your test specs, screenshots, reports, and persistent test history locally on your disk for as long as you keep them.</li>
+          <li><strong>How to Delete Data:</strong> You can delete individual test runs, screenshots, reports, secrets, or entire project folders directly from your file system or within the app at any time. Uninstalling PromptTest Studio removes the application binary; any remaining local workspace or app-data directories can be deleted manually from your user profile.</li>
+        </ul>
+      </section>
+
+      <section class="policy-section">
+        <h2>8. User Controls &amp; Contact</h2>
+        <ul>
+          <li><strong>Full Control:</strong> You control which Android devices are connected via ADB, whether screenshots or baselines are captured, which environment secrets are stored, and whether any optional external API key is configured.</li>
+          <li><strong>Questions or Requests:</strong> If you have questions about this Privacy Policy or data handling in PromptTest Studio, please reach out via our <a href="contact.html">Community &amp; Support</a> page or open an issue at <a href="https://github.com/shriramsingh/prompttest-community/issues" target="_blank" rel="noreferrer">github.com/shriramsingh/prompttest-community/issues ↗</a>.</li>
+        </ul>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+      <div class="shell">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a class="brand" href="index.html">
+              <span class="brand-mark">P</span>
+              <span>PromptTest <strong>Studio</strong></span>
+            </a>
+            <p>The visual desktop IDE for autonomous mobile QA testing on Android devices with plain English.</p>
+          </div>
+          <div class="footer-col">
+            <h4>Product</h4>
+            <ul>
+              <li><a href="features.html">Features</a></li>
+              <li><a href="downloads.html">Downloads</a></li>
+              <li><a href="changelog.html">Release Changelog</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Resources</h4>
+            <ul>
+              <li><a href="getting-started.html">Getting Started</a></li>
+              <li><a href="studio.html">Documentation</a></li>
+              <li><a href="faq.html">FAQ</a></li>
+              <li><a href="privacy.html">Privacy Policy</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Community &amp; Code</h4>
+            <ul>
+              <li><a href="https://github.com/shriramsingh/prompttest-community" target="_blank" rel="noreferrer">GitHub Community ↗</a></li>
+              <li><a href="https://www.npmjs.com/package/prompttest" target="_blank" rel="noreferrer">npm Package (CLI) ↗</a></li>
+              <li><a href="https://github.com/shriramsingh/prompttest-community/discussions" target="_blank" rel="noreferrer">Discussions ↗</a></li>
+              <li><a href="contact.html">Support &amp; Feedback</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>&copy; 2026 PromptTest Studio. All rights reserved.</span>
+          <span>Distributed via GitHub Releases · <a href="privacy.html">Privacy Policy</a></span>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Scripts with Cache-Busting -->
+    <script src="scripts/nav.js?v=2.2"></script>
+  </body>
+</html>
