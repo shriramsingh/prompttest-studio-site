@@ -58,6 +58,22 @@
         </p>
       </div>
 
+      <!-- Winget Featured Banner (Windows) -->
+      <div class="download-hero-card" style="background: linear-gradient(135deg, rgba(14, 165, 233, 0.14) 0%, rgba(15, 23, 42, 0.96) 100%); border: 1px solid rgba(56, 189, 248, 0.45); border-radius: 14px; padding: 20px 24px; margin-bottom: 28px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; box-shadow: 0 10px 30px -10px rgba(14, 165, 233, 0.25);">
+        <div style="flex: 1 1 320px;">
+          <div style="display: inline-flex; align-items: center; gap: 8px; margin-bottom: 6px;">
+            <span class="meta-tag highlight" style="background: rgba(14, 165, 233, 0.2); color: #38bdf8; border-color: rgba(56, 189, 248, 0.45);">Windows · Recommended</span>
+            <span style="font-size: 12px; color: #cbd5e1;">Official Microsoft Winget Package</span>
+          </div>
+          <h3 style="margin: 0 0 4px; font-size: 18px; color: #f8fafc;">Install in one command via Winget</h3>
+          <p style="margin: 0; font-size: 13px; color: #cbd5e1;">Automatically verifies SHA-256 checksums and enables future updates with <code>winget upgrade</code>.</p>
+        </div>
+        <div style="display: flex; align-items: center; gap: 10px; background: #020617; border: 1px solid rgba(56, 189, 248, 0.5); border-radius: 10px; padding: 10px 14px; flex: 1 1 380px; justify-content: space-between; max-width: 100%; overflow-x: auto;">
+          <code id="winget-cmd" style="font-family: var(--font-mono); font-size: 14px; font-weight: 600; color: #f8fafc; white-space: nowrap;"><span style="color: #38bdf8;">&gt;</span> winget install ShriramSingh.PromptTestStudio</code>
+          <button type="button" id="copy-winget-btn" onclick="navigator.clipboard.writeText('winget install ShriramSingh.PromptTestStudio').then(() => { const b = this; b.textContent = 'Copied ✓'; setTimeout(() => b.textContent = 'Copy', 2000); })" style="background: #0ea5e9; color: #020617; border: none; border-radius: 6px; padding: 6px 12px; font-size: 12px; font-weight: 700; cursor: pointer; white-space: nowrap; flex-shrink: 0;">Copy</button>
+        </div>
+      </div>
+
       <!-- 3-Platform Cards Grid -->
       <div class="platform-grid">
         <!-- Windows (Active) -->
@@ -80,10 +96,6 @@
             <li><span>Installation:</span> <strong>Per-user (No admin required)</strong></li>
             <li><span>Tools Included:</span> <strong>Bundled Android ADB</strong></li>
           </ul>
-          <div style="background: rgba(15, 23, 42, 0.75); border: 1px solid rgba(56, 189, 248, 0.25); border-radius: 8px; padding: 10px 12px; margin-bottom: 12px;">
-            <div style="font-size: 11px; color: var(--accent-cyan); font-weight: 600; margin-bottom: 4px; text-transform: uppercase; letter-spacing: 0.04em;">Install via Winget (Recommended)</div>
-            <pre class="code-box" style="margin: 0; padding: 8px 10px; font-size: 12px;"><code>winget install ShriramSingh.PromptTestStudio</code></pre>
-          </div>
           <a class="btn btn-primary btn-lg" id="download-windows" href="https://github.com/shriramsingh/prompttest-studio-site/releases/download/v0.2.4/PromptTest.Studio_0.2.4_x64-setup.exe" style="width: 100%; margin-top: auto;">
             <span>Download for Windows (.exe)</span>
             <span>↓</span>
