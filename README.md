@@ -1,6 +1,16 @@
 # PromptTest Studio Site
 
+[![Winget Package](https://img.shields.io/winget/v/ShriramSingh.PromptTestStudio?label=winget&color=0078D4)](https://github.com/microsoft/winget-pkgs/tree/master/manifests/s/ShriramSingh/PromptTestStudio)
+
 Public product website and distribution hub for PromptTest Studio.
+
+## Install PromptTest Studio (Windows)
+
+```powershell
+winget install ShriramSingh.PromptTestStudio
+```
+
+Or download directly from [Downloads](https://shriramsingh.github.io/prompttest-studio-site/downloads.html) (Windows, macOS, Linux).
 
 ## Pages
 
