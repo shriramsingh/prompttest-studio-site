@@ -1,5 +1,7 @@
 # PromptTest Studio 📱✨
 
+[![Winget Package](https://img.shields.io/winget/v/ShriramSingh.PromptTestStudio?label=winget)](https://github.com/microsoft/winget-pkgs/tree/master/manifests/s/ShriramSingh/PromptTestStudio)
+
 > **Official Visual Desktop IDE & Interactive Mobile QA Studio for [PromptTest](https://github.com/shriramsingh/prompttest-community)**
 
 PromptTest Studio provides a visual, interactive desktop environment for building, inspecting, and running autonomous mobile tests with plain English.
@@ -56,7 +58,11 @@ moved offline after generation. Full key-handling and rotation rules: `docs/PUBL
 
 PromptTest Studio is distributed as native desktop applications for Windows, macOS, and Linux:
 
-- 🪟 **Windows (x64):** [Download `.exe` Installer](https://github.com/shriramsingh/prompttest-studio-site/releases/latest) (NSIS per-user install, bundled ADB)
+- 🪟 **Windows (Winget — Recommended):**
+  ```powershell
+  winget install ShriramSingh.PromptTestStudio
+  ```
+- 🪟 **Windows (x64 Direct):** [Download `.exe` Installer](https://github.com/shriramsingh/prompttest-studio-site/releases/latest) (NSIS per-user install, bundled ADB)
 - 🍎 **macOS (Apple Silicon & Intel):** [Download `.dmg`](https://github.com/shriramsingh/prompttest-studio-site/releases/latest) (Universal DMG package for macOS 12+)
 - 🐧 **Linux (x64):** [Download `.AppImage`](https://github.com/shriramsingh/prompttest-studio-site/releases/latest) · [Download `.deb`](https://github.com/shriramsingh/prompttest-studio-site/releases/latest) (Ubuntu, Debian, and standalone distros)
 - 🌐 **Interactive Download Portal:** [prompttest-studio-site/downloads.html](https://shriramsingh.github.io/prompttest-studio-site/downloads.html)
