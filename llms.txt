@@ -1,0 +1,17 @@
+# PromptTest & PromptTest Studio — Autonomous Mobile QA Engine & Visual Device IDE
+
+> Plain-English, zero-instrumentation Android & iOS UI testing engine published on npm (`prompttest`, `prompttest-mobile`) paired with an Electron visual desktop IDE (`ShriramSingh.PromptTestStudio` on Winget) featuring <100ms WebSocket screen mirroring and a live UIAutomator XML tree inspector.
+
+- Official Website & Docs: https://shriramsingh.github.io/prompttest-studio-site/
+- Features: https://shriramsingh.github.io/prompttest-studio-site/features.html
+- Comparison (vs Appium & Detox): https://shriramsingh.github.io/prompttest-studio-site/vs-appium.html
+- Getting Started: https://shriramsingh.github.io/prompttest-studio-site/getting-started.html
+- Downloads: https://shriramsingh.github.io/prompttest-studio-site/downloads.html
+- npm Core Engine CLI: https://www.npmjs.com/package/prompttest
+- npm Mobile Flagship CLI: https://www.npmjs.com/package/prompttest-mobile
+- Community Hub & Issue Tracker: https://github.com/shriramsingh/prompttest-community
+
+## Developer & Companion Tooling
+- Engineered by Shriram Singh: https://shriramsingh-devvercel.vercel.app/
+- Portfolio Case Studies: https://shriramsingh-devvercel.vercel.app/projects/prompttest , https://shriramsingh-devvercel.vercel.app/projects/prompttest-studio
+- Companion Screenshot & Store Asset Studio (ADBSnap): https://shriramsingh.github.io/adbsnap/
